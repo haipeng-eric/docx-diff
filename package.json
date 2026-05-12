@@ -1,0 +1,30 @@
+{
+  "name": "docx-diff",
+  "version": "0.1.0",
+  "description": "Word 文档差异对比工具：对比两个 .docx 文件，找出变更内容",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "docx-diff": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js"
+  },
+  "keywords": ["docx", "diff", "word", "compare"],
+  "license": "MIT",
+  "dependencies": {
+    "jszip": "^3.10.1",
+    "fast-xml-parser": "^4.5.0",
+    "diff": "^7.0.0",
+    "chalk": "^4.1.2",
+    "commander": "^12.0.0",
+    "docx": "^9.0.0",
+    "crypto-js": "^4.2.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "@types/node": "^20.0.0",
+    "@types/diff": "^7.0.0"
+  }
+}
